@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	SIE_Nadjamuddin_Daeng_Malewa = {
+		name = SIE_Nadjamuddin_Daeng_Malewa
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIE/SIE_Nadjamuddin_Daeng_Malewa.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Nadjamuddin_Daeng_Malewa_S
+			allowed = {
+				original_tag = SIE
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = semipup-civilian
+			desc = SIE_Nadjamuddin_Daeng_Malewa_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

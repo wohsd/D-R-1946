@@ -1,4 +1,4 @@
-﻿capital = 266
+capital = 266
 
 #oob = "AOX_1920"
 
@@ -8,6 +8,7 @@ set_technology = {
 }
 
 recruit_character = PER_Mohammad_Reza_Shah_Pahlavi
+recruit_character = PER_Fereydoun_Mirza_Qajar
 
 set_politics = {
 	ruling_party = Dictatorship

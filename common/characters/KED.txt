@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	KED_Badlishah = {
+		name = KED_Badlishah
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KED/KED_Badlishah.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Badlishah_S
+			allowed = {
+				original_tag = KED
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Absolute_Monarchy
+			desc = KED_Badlishah_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

@@ -1,4 +1,64 @@
 characters={
 
 	
+
+	SLO_Feodor_I = {
+		name = SLO_Feodor_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SLO/SLO_Feodor_I.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Feodor_I_S
+			allowed = {
+				original_tag = SLO
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = autocratic-constitutional-monarchy
+			desc = SLO_Feodor_I_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+
+	SLO_Jozef_Tiso = {
+		name = SLO_Jozef_Tiso
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SLO/SLO_Jozef_Tiso.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Jozef_Tiso_G
+			allowed = {
+				original_tag = SLO
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Nationalist_Paternalist_Democracy
+			desc = SLO_Jozef_Tiso_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

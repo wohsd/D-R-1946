@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	YEM_Yahya_Muhammad_Hamid_ed_Din = {
+		name = YEM_Yahya_Muhammad_Hamid_ed_Din
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YEM/YEM_Yahya_Muhammad_Hamid_ed_Din.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Yahya_Muhammad_Hamid_ed_Din_S
+			allowed = {
+				original_tag = YEM
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = theocracy
+			desc = YEM_Yahya_Muhammad_Hamid_ed_Din_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

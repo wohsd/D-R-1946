@@ -1,4 +1,4 @@
-﻿capital = 43
+capital = 43
 
 #oob = "AOX_1920"
 
@@ -8,9 +8,11 @@ set_technology = {
 }
 
 recruit_character = HUN_Mihaly_Karolyi
+recruit_character = HUN_Paul_I
+recruit_character = HUN_Zoltan_Tildy
 
 set_politics = {
-	ruling_party = Liberalism
+	ruling_party = Dictatorship
 	last_election = "1918.11.11"
 	election_frequency = 72
 	elections_allowed = no

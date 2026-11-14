@@ -13,5 +13,64 @@ characters = {
 			id = -1
 		}
 	}
+
+	HUN_Paul_I = {
+		name = HUN_Paul_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUN/HUN_Paul_I.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Paul_I_S
+			allowed = {
+				original_tag = HUN
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = aristocratic-monarchy
+			desc = HUN_Paul_I_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+
+	HUN_Zoltan_Tildy = {
+		name = HUN_Zoltan_Tildy
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUN/HUN_Zoltan_Tildy.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Zoltan_Tildy_G
+			allowed = {
+				original_tag = HUN
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = conservative-agarianism
+			desc = HUN_Zoltan_Tildy_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

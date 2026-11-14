@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	PUE_Nicolaas_Jouwe = {
+		name = PUE_Nicolaas_Jouwe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PUE/PUE_Nicolaas_Jouwe.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Nicolaas_Jouwe_S
+			allowed = {
+				original_tag = PUE
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = semipup-civilian
+			desc = PUE_Nicolaas_Jouwe_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

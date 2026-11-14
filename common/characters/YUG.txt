@@ -27,5 +27,64 @@ characters = {
 			id = -1
 		}
 	}
+
+	YUG_Alexander_I = {
+		name = YUG_Alexander_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YUG/YUG_Alexander_I.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Alexander_I_S
+			allowed = {
+				original_tag = YUG
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = autocratic-constitutional-monarchy
+			desc = YUG_Alexander_I_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+
+	YUG_Nikola_Uzunovic = {
+		name = YUG_Nikola_Uzunovic
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YUG/YUG_Nikola_Uzunovic.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Nikola_Uzunovic_G
+			allowed = {
+				original_tag = YUG
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = caudillo-paternalist-democracy
+			desc = YUG_Nikola_Uzunovic_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

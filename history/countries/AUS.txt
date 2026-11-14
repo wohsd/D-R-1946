@@ -1,4 +1,4 @@
-﻿capital = 546
+capital = 546
 
 #oob = "AOX_1920"
 
@@ -8,6 +8,8 @@ set_technology = {
 }
 recruit_character = AUS_Franz_von_Papen
 recruit_character = AUS_Otto_von_Habsburg
+recruit_character = AUS_Maximilian_I
+recruit_character = AUS_Wilhelm_Miklas
 
 set_politics = {
 	ruling_party = Conservatism

@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	AFG_Amanullah = {
+		name = AFG_Amanullah
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AFG/AFG_Amanullah.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Amanullah_S
+			allowed = {
+				original_tag = AFG
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Absolute_Monarchy
+			desc = AFG_Amanullah_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

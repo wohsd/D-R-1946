@@ -9,9 +9,10 @@ set_technology = {
 recruit_character = GRE_Andrei_Alexandrovitch
 recruit_character = GRE_Alexandros_Papagos
 recruit_character = GRE_Roman_Romanov
+recruit_character = GRE_Sofoulis
 
 set_politics = {
-	ruling_party = Conservatism
+	ruling_party = Liberalism
 	last_election = "1918.11.11"
 	election_frequency = 72
 	elections_allowed = no

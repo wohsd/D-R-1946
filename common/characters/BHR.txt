@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	BHR_Salman = {
+		name = BHR_Salman
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BHR/BHR_Salman.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Salman_S
+			allowed = {
+				original_tag = BHR
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Absolute_Monarchy
+			desc = BHR_Salman_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	HEJ_Abd_al_Ilah = {
+		name = HEJ_Abd_al_Ilah
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HEJ/HEJ_Abd_al_Ilah.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Abd_al_Ilah_S
+			allowed = {
+				original_tag = HEJ
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = semipup-monarchy
+			desc = HEJ_Abd_al_Ilah_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

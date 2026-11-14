@@ -1,4 +1,4 @@
-﻿capital = 291
+capital = 291
 
 #oob = "AOX_1920"
 
@@ -8,9 +8,10 @@ set_technology = {
 }
 
 recruit_character = IRQ_Abd_al_Ilah
+recruit_character = IRQ_Ahmad_Al_Jaber
 
 set_politics = {
-	ruling_party = Dictatorship
+	ruling_party = Paternalism
 	last_election = "1918.11.11"
 	election_frequency = 72
 	elections_allowed = no

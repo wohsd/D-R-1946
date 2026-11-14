@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	EGY_Farouk_I = {
+		name = EGY_Farouk_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EGY/EGY_Farouk_I.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Farouk_I_S
+			allowed = {
+				original_tag = EGY
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Absolute_Monarchy
+			desc = EGY_Farouk_I_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

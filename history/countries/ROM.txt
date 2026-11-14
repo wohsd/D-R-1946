@@ -1,4 +1,4 @@
-﻿capital = 46
+capital = 46
 
 #oob = "AOX_1920"
 
@@ -8,6 +8,8 @@ set_technology = {
 }
 
 recruit_character = ROM_Mihai_I
+recruit_character = ROM_George_II
+recruit_character = ROM_Ion_G_Duca
 
 set_politics = {
 	ruling_party = Dictatorship

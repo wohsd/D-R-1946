@@ -1,0 +1,32 @@
+characters = {
+
+	CEY_Stephen_Senanayake = {
+		name = CEY_Stephen_Senanayake
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CEY/CEY_Stephen_Senanayake.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Stephen_Senanayake_G
+			allowed = {
+				original_tag = CEY
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Authoritarian_Conservatism
+			desc = CEY_Stephen_Senanayake_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+}

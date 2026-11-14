@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	PER_Fereydoun_Mirza_Qajar = {
+		name = PER_Fereydoun_Mirza_Qajar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PER/PER_Fereydoun_Mirza_Qajar.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Fereydoun_Mirza_Qajar_S
+			allowed = {
+				original_tag = PER
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = autocratic-constitutional-monarchy
+			desc = PER_Fereydoun_Mirza_Qajar_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

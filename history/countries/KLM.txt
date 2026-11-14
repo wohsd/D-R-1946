@@ -15,10 +15,11 @@ set_war_support = 0.7
 #设置战争支持度
 
 recruit_character = 
+recruit_character = KLM_Hamid_II
 #获取领导人，将领（在common\characters\你的国家tag）
 
 set_politics = {
-	ruling_party = Liberalism
+	ruling_party = Paternalism
 	#领导该国家的派系，共产：communism，法西斯：fascism，民主：democratic，中立：neutrality
 	last_election = 1919.1.1
 	#最后一次选举（"年.月.日" （p社sb代码，无法早于该日期））

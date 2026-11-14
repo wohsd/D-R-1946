@@ -1,0 +1,15 @@
+capital = 1754
+
+recruit_character = MDV_Abdul_Majeed_Didi
+
+set_politics = {
+	ruling_party = Dictatorship
+	last_election = "1942.1.1.1"
+	election_frequency = 72
+	elections_allowed = no
+}
+set_popularities = {
+	Dictatorship = 80
+	Conservatism = 15
+	Liberalism = 5
+}

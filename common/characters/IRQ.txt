@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	IRQ_Ahmad_Al_Jaber = {
+		name = IRQ_Ahmad_Al_Jaber
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/IRQ/IRQ_Ahmad_Al_Jaber.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Ahmad_Al_Jaber_S
+			allowed = {
+				original_tag = IRQ
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = semipup-monarchy
+			desc = IRQ_Ahmad_Al_Jaber_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

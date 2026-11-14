@@ -1,0 +1,16 @@
+capital = 511
+
+recruit_character = CEY_Stephen_Senanayake
+
+set_politics = {
+	ruling_party = Conservatism
+	last_election = "1942.1.1.1"
+	election_frequency = 72
+	elections_allowed = yes
+}
+set_popularities = {
+	Conservatism = 60
+	Liberalism = 25
+	Reformism = 10
+	Nationalism = 5
+}

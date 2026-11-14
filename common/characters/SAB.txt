@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	SAB_Datu_Pengiran_Ahmad_Raffi = {
+		name = SAB_Datu_Pengiran_Ahmad_Raffi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SAB/SAB_Datu_Pengiran_Ahmad_Raffi.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Datu_Pengiran_Ahmad_Raffi_S
+			allowed = {
+				original_tag = SAB
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = semipup-civilian
+			desc = SAB_Datu_Pengiran_Ahmad_Raffi_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
