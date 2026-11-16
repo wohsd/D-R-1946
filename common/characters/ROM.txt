@@ -13,5 +13,64 @@ characters = {
 			id = -1
 		}
 	}
+
+	ROM_George_II = {
+		name = ROM_George_II
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ROM/ROM_George_II.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = George_II_S
+			allowed = {
+				original_tag = ROM
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = aristocratic-monarchy
+			desc = ROM_George_II_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+
+	ROM_Ion_G_Duca = {
+		name = ROM_Ion_G_Duca
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ROM/ROM_Ion_G_Duca.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Ion_G_Duca_G
+			allowed = {
+				original_tag = ROM
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Liberal_Conservatism
+			desc = ROM_Ion_G_Duca_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	SPR_Joaquin_Maurin = {
+		name = SPR_Joaquin_Maurin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPR/SPR_Joaquin_Maurin.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Joaquin_Maurin_G
+			allowed = {
+				original_tag = SPR
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Radical_Socialism_type
+			desc = SPR_Joaquin_Maurin_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

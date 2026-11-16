@@ -63,4 +63,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	FRA_Georges_Claude = {
+		name = FRA_Georges_Claude
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRA/FRA_Georges_Claude.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Georges_Claude_G
+			allowed = {
+				original_tag = FRA
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Integral_nat
+			desc = FRA_Georges_Claude_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

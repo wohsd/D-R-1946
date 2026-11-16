@@ -1,4 +1,4 @@
-﻿capital = 2
+capital = 2
 
 #oob = "AOX_1920"
 
@@ -8,6 +8,8 @@ set_technology = {
 }
 
 recruit_character = ITA_Pietro_Badoglio
+recruit_character = ITA_Amintore_Fanfani
+recruit_character = ITA_Gioacchino_Napoleone_V
 
 set_politics = {
 	ruling_party = Conservatism

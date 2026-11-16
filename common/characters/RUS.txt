@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	RUS_Nicholas_II = {
+		name = RUS_Nicholas_II
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RUS/RUS_Nicholas_II.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Nicholas_II_S
+			allowed = {
+				original_tag = RUS
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = autocratic-constitutional-monarchy
+			desc = RUS_Nicholas_II_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

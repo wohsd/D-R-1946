@@ -27,5 +27,64 @@ characters = {
 			id = -1
 		}
 	}
+
+	AUS_Maximilian_I = {
+		name = AUS_Maximilian_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AUS/AUS_Maximilian_I.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Maximilian_I_S
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Authoritarian_Conservatism
+			desc = AUS_Maximilian_I_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+
+	AUS_Wilhelm_Miklas = {
+		name = AUS_Wilhelm_Miklas
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AUS/AUS_Wilhelm_Miklas.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Wilhelm_Miklas_G
+			allowed = {
+				original_tag = AUS
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Authoritarian_Conservatism
+			desc = AUS_Wilhelm_Miklas_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

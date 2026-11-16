@@ -43,4 +43,34 @@ characters = {
 		}
 	}
 
+
+	GRE_Sofoulis = {
+		name = GRE_Sofoulis
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRE/GRE_Sofoulis.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Sofoulis_G
+			allowed = {
+				original_tag = GRE
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Classical_Liberalism
+			desc = GRE_Sofoulis_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

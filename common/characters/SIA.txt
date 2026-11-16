@@ -28,5 +28,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	SIA_Plaek_Phibunsongkhram = {
+		name = SIA_Plaek_Phibunsongkhram
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIA/SIA_Plaek_Phibunsongkhram.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Plaek_Phibunsongkhram_G
+			allowed = {
+				original_tag = SIA
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = nationalist-autocracy
+			desc = SIA_Plaek_Phibunsongkhram_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

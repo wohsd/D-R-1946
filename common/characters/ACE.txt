@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	ACE_Tunku_Raja_Ibrahim = {
+		name = ACE_Tunku_Raja_Ibrahim
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ACE/ACE_Tunku_Raja_Ibrahim.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Tunku_Raja_Ibrahim_S
+			allowed = {
+				original_tag = ACE
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = semipup-monarchy
+			desc = ACE_Tunku_Raja_Ibrahim_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

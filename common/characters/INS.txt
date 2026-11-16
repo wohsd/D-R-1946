@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	INS_Raden_Sutomo = {
+		name = INS_Raden_Sutomo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/INS/INS_Raden_Sutomo.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Raden_Sutomo_S
+			allowed = {
+				original_tag = INS
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = semipup-civilian
+			desc = INS_Raden_Sutomo_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

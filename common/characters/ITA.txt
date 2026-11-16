@@ -13,5 +13,64 @@ characters = {
 			id = -1
 		}
 	}
+
+	ITA_Amintore_Fanfani = {
+		name = ITA_Amintore_Fanfani
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/ITA_Amintore_Fanfani.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Amintore_Fanfani_G
+			allowed = {
+				original_tag = ITA
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = progressive-conservatism
+			desc = ITA_Amintore_Fanfani_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+
+	ITA_Gioacchino_Napoleone_V = {
+		name = ITA_Gioacchino_Napoleone_V
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/ITA_Gioacchino_Napoleone_V.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Gioacchino_Napoleone_V_S
+			allowed = {
+				original_tag = ITA
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = bonaparte-auto-cm
+			desc = ITA_Gioacchino_Napoleone_V_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

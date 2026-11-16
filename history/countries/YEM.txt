@@ -1,4 +1,4 @@
-﻿capital = 293
+capital = 293
 
 #oob = "AOX_1920"
 
@@ -8,9 +8,10 @@ set_technology = {
 }
 
 recruit_character = YEM_Ahmad_bin_Yahya
+recruit_character = YEM_Yahya_Muhammad_Hamid_ed_Din
 
 set_politics = {
-	ruling_party = Conservatism
+	ruling_party = Dictatorship
 	last_election = "1918.11.11"
 	election_frequency = 72
 	elections_allowed = no

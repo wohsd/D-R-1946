@@ -1,4 +1,4 @@
-﻿capital = 907
+capital = 907
 
 #oob = "AOX_1920"
 
@@ -9,6 +9,7 @@ set_technology = {
 
 
 recruit_character = EGY_Abbas_II_Hilmi_Bey
+recruit_character = EGY_Farouk_I
 
 set_politics = {
 	ruling_party = Dictatorship

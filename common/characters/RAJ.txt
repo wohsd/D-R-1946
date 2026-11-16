@@ -7,11 +7,10 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = Populist_Conservatism
+			ideology = social-radicalism
 			desc = RAJ_Subhash_Chandra_Bose_desc
 			expire = "2000.1.1.1"
 			id = -1
 		}
 	}
 }
-	

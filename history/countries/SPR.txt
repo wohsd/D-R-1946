@@ -1,4 +1,4 @@
-﻿capital = 41
+capital = 41
 
 #oob = "AOX_1920"
 
@@ -8,9 +8,10 @@ set_technology = {
 }
 
 recruit_character = SPR_Jose_Maria_Leon
+recruit_character = SPR_Joaquin_Maurin
 
 set_politics = {
-	ruling_party = Conservatism
+	ruling_party = Radical_Socialism
 	last_election = "1918.11.11"
 	election_frequency = 72
 	elections_allowed = no

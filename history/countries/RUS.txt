@@ -1,4 +1,4 @@
-﻿capital = 195
+capital = 195
 
 oob = "SOV_1939_nsb"
 set_air_oob = "SOV_1939_air_bba"
@@ -93,6 +93,7 @@ set_technology = {
 }
 
 recruit_character = RUS_Lvan_Alexandrovich_Llyin
+recruit_character = RUS_Nicholas_II
 
 set_politics = {
 	ruling_party = Conservatism

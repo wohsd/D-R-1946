@@ -1,0 +1,32 @@
+characters = {
+
+	MDV_Abdul_Majeed_Didi = {
+		name = MDV_Abdul_Majeed_Didi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDV/MDV_Abdul_Majeed_Didi.png"
+			}
+		}
+		advisor={	
+			slot = head_of_state
+			idea_token = Abdul_Majeed_Didi_S
+			allowed = {
+				original_tag = MDV
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Absolute_Monarchy
+			desc = MDV_Abdul_Majeed_Didi_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
+}

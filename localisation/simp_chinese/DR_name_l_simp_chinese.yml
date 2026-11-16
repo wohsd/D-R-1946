@@ -1,4 +1,4 @@
-﻿﻿﻿﻿﻿﻿l_simp_chinese:
+﻿﻿l_simp_chinese:
 GER_Franz_von_Papen:0 "弗朗茨·冯·帕彭"
 GER_Franz_von_Papen_desc:0 ""
 GER_Werner_Heisenberg:0 "沃纳·海森堡"
@@ -60,12 +60,6 @@ JAP_Tojo_Hideki:0 "东条英机"
  JAP_Takao_Saito_desc:0 "生于：§H1870年9月13日§!\n出生地：§H日本兵库县§!\n\n斋藤隆夫，自町田忠治退阵后的新一代民政党总裁，民政党自由派的代表，早年从东京专门学校毕业，而后从事律师职业。\n\n1912年起13次当选众议院议员，属于宪政本党。1926年宪政本党改组为民政党之后，斋藤的职业生涯芝麻开花节节高，到了1936年，斋藤已经爬到了民政党总务的职位，成为仅次于町田忠治、币原喜重郎的民政党三号人物，与永井柳太郎、安达谦藏齐平。\n\n1940年，随着币原喜重郎的隐退和町田忠治的党内控制力衰萎，以川崎克、樱内幸雄、永井柳太郎为首的民政党反主流派开始策划拆散民政党，为了维系党内团结，町田将总裁职位让给斋藤。最终斋藤在民政党元气大伤的情况下清除了反主流派，保住了民政党的存在。1942年，在被普遍认为是“民政党币原系皇太子”的吉田茂的撮合下，斋藤的民政党和金光的政友会实现了“政民提携”，随后在次年发起“第三次护宪运动”击溃了南次郎的国协党内阁。也因此，斋藤隆夫被冠以和犬养毅、尾崎行雄等人同样的“宪政之神”绰号。\n\n步入1946年，随着越南战争进入白热化与政友会内阁的失势，斋藤隆夫以其反战的形象被日本政坛寄以厚望并被送入组阁。至于斋藤能否兑现他的承诺，恐怕有待考量。"
  JAP_Yasuo_Kanemitsu:0 "金光庸夫"
  JAP_Yasuo_Kanemitsu_desc:0 "生于：§H1877年3月13日§!\n出生地：§H日本大分县§!\n\n金光庸夫，政友会的四代目总裁，早年任职税务、海关系统；1913年创办大正生命保险并任社长，同时兼任日本火灾海上保险、东亚烟草等企业高管，是铃木商店系财阀代表人物，还担任东京商业会议所副议长。自1920年起，金光当选日本众议院议员，累计9次当选，不久后加入立宪政友会，历任政友会总务、众议院副议长。\n\n1940年三代目总裁床次竹二郎去世后，面对中岛知久平、小川平等政友会反主流派撕裂政友会的活动，作为床次系直系的金光庸夫临危受命，在前田米藏等人的支持下顶住了政友会的分裂，并联合民政党的斋藤隆夫发起了\"第三次护宪运动\"，推翻了南次郎内阁。而后在1945年第二届尾崎行雄内阁总辞职后独立组阁。\n\n金光作为政友会总裁，其强硬的外交态度始终令政坛感到忧虑，甚至有人认为，金光所带来的，将会是日本帝国的新的战争之年。"
- JAP_Yongren:0 "雍仁"
- JAP_Yongren_desc:0 "生于：§H1902年6月25日§!\n势力：§H日本皇族§!\n\n日本皇族，大正天皇与贞明皇后次子，昭和天皇之弟，小名淳宫。年少的时候与裕仁和宣仁共同长大，据说三个人的关系不错。与其兄比起来，是最活泼的一个。\n\n自大哥裕仁身死虎之门事变中，被人称为皇太弟的雍仁自然接过了全日本的权力。和沉默寡言的昭和天皇相比，他在滑雪，橄榄球等项目上大出风头。被称为体育王子，他更受到全体国民的爱戴。他的家庭沙龙是上流贵族子弟的榜样。\n\n但大哥裕仁的过世，令其大受打击。身体健康的他在1940年被诊断出肺结核，到了第二年，回到御殿场疗养，从此基本淡出日本政坛。"
- JAP_Ryoki_Machijiri:0 "町尻量基"
- JAP_Ryoki_Machijiri_desc:0 ""
- JAP_Yonai_Mitsumasa:0 "米内光政"
- JAP_Yonai_Mitsumasa_desc:0 "米内光政是日本海军大将，曾担任日本联合舰队司令长官。"
  JAP_Togo_Minoru:0 "东乡茂德"
  JAP_Togo_Minoru_desc:0 "东乡茂德是日本海军大将，曾任外务大臣和首相，在二战期间担任重要职务。"
  JAP_Shigeru_Yoshida:0 "吉田茂"
@@ -74,36 +68,6 @@ JAP_Tojo_Hideki:0 "东条英机"
  JAP_Nobuhito_desc:0 "秩父宫雍仁亲王是大正天皇次子，昭和天皇之弟，日本皇族成员。"
  JAP_Tokusaburo_Bedji:0 "床次德二"
  JAP_Tokusaburo_Bedji_desc:0 "床次德二是日本政治人物，曾担任内务大臣等职务。"
- JAP_Koaze_Shozo:0 "河边正三"
- JAP_Koaze_Shozo_desc:0 "河边正三是日本陆军中将，曾任关东军司令官。"
- JAP_Inoue_Nariaki:0 "井上成美"
- JAP_Inoue_Nariaki_desc:0 "井上成美是日本海军中将，曾任海军省次官。"
- JAP_Asaka_Yatsuhiko:0 "朝香宫鸠彦王"
- JAP_Asaka_Yatsuhiko_desc:0 "朝香宫鸠彦王是日本陆军大将，昭和天皇的叔父，南京大屠杀主要元凶之一。"
- JAP_Tominaga_Kyoji:0 "富永恭次"
- JAP_Tominaga_Kyoji_desc:0 "富永恭次是日本陆军中将，曾任第14方面军参谋长。"
- JAP_Toyoda_Soemu:0 "丰田副武"
- JAP_Toyoda_Soemu_desc:0 "丰田副武是日本海军大将，曾任联合舰队司令官、军令部总长。"
- JAP_Nemoto_Hiroshi:0 "根本博"
- JAP_Nemoto_Hiroshi_desc:0 "根本博是日本陆军中将，曾任华北方面军司令官。"
- JAP_Okumura_Yasuji:0 "冈村宁次"
- JAP_Okumura_Yasuji_desc:0 "冈村宁次是日本陆军大将，曾任中国派遣军总司令。战后被国民党政府无罪释放。"
- JAP_Kobayashi_Jin:0 "小林仁"
- JAP_Kobayashi_Jin_desc:0 "小林仁是日本海军中将，曾任镇海警备府司令官。"
- JAP_Mito_Hiroshi:0 "三戸寿"
- JAP_Mito_Hiroshi_desc:0 "三戸寿是日本海军少将，曾任横须贺镇守府司令官。"
- JAP_Hata_Shunroku:0 "畑俊六"
- JAP_Hata_Shunroku_desc:0 "畑俊六是日本陆军元帅，曾任侵华日军总司令，指挥武汉会战、豫湘桂会战等重大战役。"
- JAP_Koiso_Kuniaki:0 "小矶国昭"
- JAP_Koiso_Kuniaki_desc:0 "小矶国昭是日本陆军大将，曾任首相兼陆军大臣，积极推动战争扩张。"
- JAP_Terauchi_Hisaichi:0 "寺内寿一"
- JAP_Terauchi_Hisaichi_desc:0 "寺内寿一是日本陆军大将，曾任南方军总司令，负责东南亚战场作战。"
- JAP_Araki_Sadao:0 "荒木贞夫"
- JAP_Araki_Sadao_desc:0 "荒木贞夫是日本陆军大将，皇道派领袖之一，曾任陆军大臣。"
- JAP_Honjo_Shigeru:0 "本庄繁"
- JAP_Honjo_Shigeru_desc:0 "本庄繁是日本陆军大将，曾任关东军司令官，参与策划九一八事变。"
- JAP_Tada_Shun:0 "多田骏"
- JAP_Tada_Shun_desc:0 "多田骏是日本陆军中将，曾任华北方面军司令官，推行囚笼政策。"
  JAP_Yoshida_faction_staff:0 "吉田派幕僚"
  JAP_Yoshida_faction_staff_desc:0 "吉田派幕僚集团代表着战后日本政治主流派系的力量，在政策制定和执行中发挥着重要的影响力，致力于维护国家稳定和推动经济发展。"
  JAP_Constitutional_Norm_Thirty_Years:0 "立宪三十年传统"
@@ -285,10 +249,7 @@ SIK_WuZhongXing_desc:0 "吴忠信"
 ROM_Mihai_I:0 "米哈伊一世"
 ROM_Mihai_I_desc:0 ""
 
-
 POR_Antonio_de_Oliveira_Salazar:0 "安东尼奥·萨拉查"
-
-
 
 CHI_JiangZhongZheng:0 "蒋介石"
 CHI_JiangZhongZheng_desc:0 ""
@@ -344,9 +305,6 @@ CHI_LingBiao_desc:0 ""
 CHI_KangSheng:0 "康生"
 CHI_KangSheng_desc:0 ""
 
-CHI_HuangQiXiang:0 "黄琪翔"
-CHI_HuangQiXiang_desc:0 ""
-
 CHI_ChenMingQu:0 "陈铭枢"
 CHI_ChenMingQu_desc:0 ""
 
@@ -356,13 +314,11 @@ CHI_GuWeiJun_desc:0 ""
 CHI_YuHangMou:0 "于汉谋"
 CHI_YuHangMou_desc:0 ""
 
-
 HOL_Willem_Schermerhorn:0 "威廉·舍默尔霍恩"
 HOL_Willem_Schermerhorn_desc:0 ""
 
 NZL_Peter_Fraser:0 "彼得·弗雷泽"
 NZL_Peter_Fraser_desc:0 ""
-
 
 CAR_Erwin_Rommel:0 "埃尔温·隆美尔"
 CAR_Erwin_Rommel_desc:0 ""
@@ -382,7 +338,6 @@ KUW_Sheikh_Ahmed_Al_Jaber_Al_Sabah_desc:0 ""
 KEN_Dedan_Kimathi:0 "德丹·基马蒂"
 KEN_Dedan_Kimathi_desc:0 ""
 
-
 OMA_Said_bin_Taimur:0 "赛义德·本·泰穆尔"
 OMA_Said_bin_Taimur_desc:0 "赛义德·本·泰穆尔·阿勒赛义德是马斯喀特和阿曼的苏丹，一位以极度保守和孤立政策著称的统治者。在他的统治下，该国仍是世界上最落后与封闭的国家之一，教育、旅行和现代医学受到严格限制。他不惜一切代价维护传统的决心，使他与席卷全球的变革和现代化浪潮格格不入。"
 
@@ -391,7 +346,6 @@ YEM_Ahmad_bin_Yahya_desc:0 "伊玛目艾哈迈德·本·叶海亚·哈米德丁�
 
 LIB_William_Tubman:0 "威廉·杜伯曼"
 LIB_William_Tubman_desc:0 "威廉·杜伯曼是利比里亚的总统。他的总统任期开启了一个被称为'杜伯曼时代'的重大变革与经济发展时期。通过他的'开放门户'政策，他吸引了主要投向橡胶和铁矿石行业的外国投资。在维持美裔利比里亚精英政治主导地位的同时，他也采取措施让原住民更好地融入国家生活，培养了团结与进步的氛围。"
-
 
 NGA_Sir_John_Stuart_Macpherson:0 "约翰·斯图尔特·麦克弗森"
 NGA_Sir_John_Stuart_Macpherson_desc:0 "约翰·斯图尔特·麦克弗森爵士是尼日利亚的殖民地总督。作为一名经验丰富的行政官员，他正负责引导尼日利亚走过战后宪政改革的复杂进程。他的政策旨在通过引入更多的尼日利亚人参与治理，来逐步实现这个庞大而多元的殖民地走向自治。他主持制定的'麦克弗森宪法'正是这一方向的关键步骤，尽管它需要平衡各方日益增长且时常冲突的政治诉求。"
@@ -410,11 +364,6 @@ COG_Joseph_Kasavubu_desc:0 "领导刚果摆脱比利时殖民统治获得独立�
 
 MAD_Gabriel_Ramanantsoa:0 "加布里埃尔·拉马南楚阿"
 MAD_Gabriel_Ramanantsoa_desc:0 "他通过政变上台后，推行一系列社会经济改革，试图缓解国内矛盾，同时维护马达加斯加的民族独立与国家稳定，对该国现代政治发展产生重要影响。"
-
-
-
-
-
 
 CUB_Fulgencio_Batista_y_Zaldivar:0 "富尔亨西奥·萨尔迪瓦"
 CUB_Fulgencio_Batista_y_Zaldivar_desc:0 ""
@@ -440,7 +389,6 @@ BOL_Gualberto_Villarroel_desc:0 ""
 CHL_Juan_Antonio_Rios:0 "胡安·里奥斯"
 CHL_Juan_Antonio_Rios_desc:0 ""
 
-
 HAI_Franck_Lavaud:0 "弗朗克·拉沃"
 HAI_Franck_Lavaud_desc:0 ""
 
@@ -450,7 +398,6 @@ URG_Tomas_Berreta_desc:0 ""
 DOM_Rafael_Leonidas_Trujillo_Molina:0 "拉斐尔·莱昂尼达斯·特希略·莫利纳"
 DOM_Rafael_Leonidas_Trujillo_Molina_desc:0 ""
 
-
 SKK_Tashi_Namgyal:0 "帕尔登·纳姆加尔"
 SKK_Tashi_Namgyal_desc:0 ""
 
@@ -459,7 +406,6 @@ BHU_Jigme_Wangchuk_desc:0 ""
 
 NEP_Tribhuvan:0 "特里布文·沙阿"
 NEP_Tribhuvan_desc:0 ""
-
 
 CHI_WeiLiHuang:0 "卫立煌"
 CHI_WeiLiHuang_desc:0 ""
@@ -475,7 +421,6 @@ CHI_ZhouEngLai_desc:0 ""
 
 CHI_SongZhiWeng:0 "宋子文"
 CHI_SongZhiWeng_desc:0 ""
-
 
 CHI_XueYue:0 "薛岳"
 CHI_XueYue_desc:0 ""
@@ -504,7 +449,6 @@ CHI_DengYangDa_desc:0 ""
 CHI_JiangGuangDing:0 "蒋光鼎"
 CHI_JiangGuangDing_desc:0 ""
 
-
 BEL_Hubert_Pierlot:0 "于贝尔·皮埃洛"
 BEL_Hubert_Pierlot_desc:0 ""
 
@@ -525,8 +469,6 @@ SEN_Sir_Arthur_Richards_desc:0 ""
 
 NGR_Charles_Arden_Clarke:0 "查尔斯·阿登·克拉克"
 NGR_Charles_Arden_Clarke_desc:0 ""
-
-
 
 GER_Helene_Wessel:0 "海伦·韦塞尔"
 GER_Helene_Wessel_desc:0 ""
@@ -551,7 +493,6 @@ GER_Johann_Krosigk_desc:0 ""
 
 JAP_Yongren:0 "雍仁"
 JAP_Yongren_desc:0 "生于：§H1902年6月25日§!\n势力：§H日本皇族§!\n\n日本皇族，大正天皇与贞明皇后次子，昭和天皇之弟，小名淳宫。年少的时候与裕仁和宣仁共同长大，据说三个人的关系不错。与其兄比起来，是最活泼的一个。\n\n自大哥裕仁身死虎之门事变中，被人称为皇太弟的雍仁自然接过了全日本的权力。和沉默寡言的昭和天皇相比，他在滑雪，橄榄球等项目上大出风头。被称为体育王子，他更受到全体国民的爱戴。他的家庭沙龙是上流贵族子弟的榜样。\n\n但大哥裕仁的过世，令其大受打击。身体健康的他在1940年被诊断出肺结核，到了第二年，回到御殿场疗养，从此基本淡出日本政坛。"
-
 
 PAK_Muhammad_Ali_Jinnah:0 "穆罕默德·阿里·真纳"
 PAK_Muhammad_Ali_Jinnah_desc:0 ""
@@ -699,7 +640,6 @@ DRV_Hoang_Van_Hoan_desc:0 ""
 DRV_Tran_Huy_Lieu:0 "陈辉燎"
 DRV_Tran_Huy_Lieu_desc:0 ""
 
-
 PAN_Enrique_Adolfo_Jimenez:0 "恩里克·阿道夫·希门尼斯"
 PAN_Enrique_Adolfo_Jimenez_desc:0 "恩里克·阿道夫·希门尼斯（巴拿马前总统，巴拿马主义党相关政治人物）"
 
@@ -723,3 +663,87 @@ MCU_Gabriel_Mauricio_Teixeira_desc:0 "加布里埃尔·毛里西奥·特谢拉�
 
 HKG_Sir_Chau_Tsun_nin:0 "周埈年"
 HKG_Sir_Chau_Tsun_nin_desc:0 "周埈年爵士是香港殖民政府的领导人，代表英国对香港进行殖民统治。"
+
+# === 1946开局新增国家领导人 ===
+
+# === 1946开局新增国家领导人 ===
+ITA_Amintore_Fanfani:0 "阿明托雷·范范尼"
+ITA_Amintore_Fanfani_desc:0 ""
+ITA_Gioacchino_Napoleone_V:0 "焦阿基诺·拿破仑五世"
+ITA_Gioacchino_Napoleone_V_desc:0 ""
+FRA_Georges_Claude:0 "乔治·克劳德"
+FRA_Georges_Claude_desc:0 ""
+FRF_Vincent_Auriol:0 "樊尚·奥里奥尔"
+FRF_Vincent_Auriol_desc:0 ""
+AUS_Maximilian_I:0 "马克西米连一世"
+AUS_Maximilian_I_desc:0 ""
+AUS_Wilhelm_Miklas:0 "威廉·米克拉斯"
+AUS_Wilhelm_Miklas_desc:0 ""
+RUS_Nicholas_II:0 "尼古拉二世"
+RUS_Nicholas_II_desc:0 ""
+GRE_Sofoulis:0 "索福利斯"
+GRE_Sofoulis_desc:0 ""
+EGY_Farouk_I:0 "法鲁克一世"
+EGY_Farouk_I_desc:0 ""
+PER_Fereydoun_Mirza_Qajar:0 "费雷敦·米尔扎·卡扎尔"
+PER_Fereydoun_Mirza_Qajar_desc:0 ""
+SIA_Plaek_Phibunsongkhram:0 "贝·披汶颂堪"
+SIA_Plaek_Phibunsongkhram_desc:0 ""
+MAL_Mustapha_Hussein:0 "慕斯达法·胡先"
+MAL_Mustapha_Hussein_desc:0 ""
+JOR_Ibrahim_I:0 "易卜拉欣一世"
+JOR_Ibrahim_I_desc:0 ""
+KED_Badlishah:0 "巴德利沙阿"
+KED_Badlishah_desc:0 ""
+BRN_Ahmad_Tajuddin:0 "艾哈迈德·塔杰丁"
+BRN_Ahmad_Tajuddin_desc:0 ""
+ACE_Tunku_Raja_Ibrahim:0 "端姑拉惹易卜拉欣"
+ACE_Tunku_Raja_Ibrahim_desc:0 ""
+INS_Raden_Sutomo:0 "拉登·苏托莫"
+INS_Raden_Sutomo_desc:0 ""
+KLM_Hamid_II:0 "哈米德二世"
+KLM_Hamid_II_desc:0 ""
+SIE_Nadjamuddin_Daeng_Malewa:0 "纳贾穆丁·丹·马莱瓦"
+SIE_Nadjamuddin_Daeng_Malewa_desc:0 ""
+PUE_Nicolaas_Jouwe:0 "尼古拉斯·乔维"
+PUE_Nicolaas_Jouwe_desc:0 ""
+TTS_Protectorate_Government:0 "帝汶群岛保护国政府"
+TTS_Protectorate_Government_desc:0 ""
+SAB_Datu_Pengiran_Ahmad_Raffi:0 "敦彭吉兰·艾哈迈德·拉菲"
+SAB_Datu_Pengiran_Ahmad_Raffi_desc:0 ""
+IRQ_Ahmad_Al_Jaber:0 "艾哈迈德·贾比尔"
+IRQ_Ahmad_Al_Jaber_desc:0 ""
+HEJ_Abd_al_Ilah:0 "阿卜杜勒·伊拉"
+HEJ_Abd_al_Ilah_desc:0 ""
+YEM_Yahya_Muhammad_Hamid_ed_Din:0 "叶海亚·穆罕默德·哈米德丁"
+YEM_Yahya_Muhammad_Hamid_ed_Din_desc:0 ""
+QAT_Abdullah:0 "阿卜杜拉"
+QAT_Abdullah_desc:0 ""
+BHR_Salman:0 "萨勒曼"
+BHR_Salman_desc:0 ""
+SPR_Joaquin_Maurin:0 "华金·毛林"
+SPR_Joaquin_Maurin_desc:0 ""
+POR_Antonio_Maria_da_Silva:0 "安东尼奥·马里亚·达席尔瓦"
+POR_Antonio_Maria_da_Silva_desc:0 ""
+HUN_Paul_I:0 "保罗一世"
+HUN_Paul_I_desc:0 ""
+HUN_Zoltan_Tildy:0 "佐尔坦·蒂尔迪"
+HUN_Zoltan_Tildy_desc:0 ""
+SLO_Feodor_I:0 "费奥多尔一世"
+SLO_Feodor_I_desc:0 ""
+SLO_Jozef_Tiso:0 "约瑟夫·蒂索"
+SLO_Jozef_Tiso_desc:0 ""
+YUG_Alexander_I:0 "亚历山大一世"
+YUG_Alexander_I_desc:0 ""
+YUG_Nikola_Uzunovic:0 "尼古拉·乌祖诺维奇"
+YUG_Nikola_Uzunovic_desc:0 ""
+ROM_George_II:0 "乔治二世"
+ROM_George_II_desc:0 ""
+ROM_Ion_G_Duca:0 "扬·杜卡"
+ROM_Ion_G_Duca_desc:0 ""
+AFG_Amanullah:0 "阿曼努拉"
+AFG_Amanullah_desc:0 ""
+CEY_Stephen_Senanayake:0 "斯蒂芬·森纳那亚克"
+CEY_Stephen_Senanayake_desc:0 ""
+MDV_Abdul_Majeed_Didi:0 "阿卜杜勒·马吉·迪迪"
+MDV_Abdul_Majeed_Didi_desc:0 ""

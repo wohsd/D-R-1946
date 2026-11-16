@@ -1,4 +1,4 @@
-﻿capital = 335
+capital = 335
 
 #oob = "AOX_1920"
 
@@ -8,9 +8,10 @@ set_technology = {
 }
 
 recruit_character = INS_Bung_Sukarno
+recruit_character = INS_Raden_Sutomo
 
 set_politics = {
-	ruling_party = Conservatism
+	ruling_party = Paternalism
 	last_election = "1918.11.11"
 	election_frequency = 72
 	elections_allowed = no

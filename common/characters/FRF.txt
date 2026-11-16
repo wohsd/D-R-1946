@@ -1,4 +1,34 @@
 characters={
 
 	
+
+	FRF_Vincent_Auriol = {
+		name = FRF_Vincent_Auriol
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FRF/FRF_Vincent_Auriol.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Vincent_Auriol_G
+			allowed = {
+				original_tag = FRF
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = Social_Democracy
+			desc = FRF_Vincent_Auriol_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }

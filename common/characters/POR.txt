@@ -13,5 +13,34 @@ characters = {
 			id = -1
 		}
 	}
+
+	POR_Antonio_Maria_da_Silva = {
+		name = POR_Antonio_Maria_da_Silva
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/POR/POR_Antonio_Maria_da_Silva.png"
+			}
+		}
+		advisor={	
+			slot = head_of_government
+			idea_token = Antonio_Maria_da_Silva_G
+			allowed = {
+				original_tag = POR
+			}
+			available = {
+			}
+			traits = {
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = radicalism
+			desc = POR_Antonio_Maria_da_Silva_desc
+			expire = "2000.1.1.1"
+			id = -1
+		}
+	}
 }
-	

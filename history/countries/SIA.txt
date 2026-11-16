@@ -1,4 +1,4 @@
-﻿capital = 289
+capital = 289
 
 #oob = "AOX_1920"
 
@@ -9,6 +9,7 @@ set_technology = {
 
 recruit_character = SIA_Rama_VIII
 recruit_character = SIA_Payom_Julanont
+recruit_character = SIA_Plaek_Phibunsongkhram
 set_politics = {
 	ruling_party = Dictatorship
 	last_election = "1918.11.11"

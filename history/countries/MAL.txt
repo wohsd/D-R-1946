@@ -1,4 +1,4 @@
-﻿capital = 336
+capital = 336
 
 #oob = "AOX_1920"
 
@@ -8,9 +8,10 @@ set_technology = {
 }
 
 recruit_character = MAL_Tunku_Abdul_Rahman_Putra_Al_Haj
+recruit_character = MAL_Mustapha_Hussein
 
 set_politics = {
-	ruling_party = Conservatism
+	ruling_party = Paternalism
 	last_election = "1918.11.11"
 	election_frequency = 72
 	elections_allowed = no
