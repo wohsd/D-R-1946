@@ -403,20 +403,38 @@ Integral_nat_desc:0 ""
 
 ###各国政党
 
-JAP_Liberalism_party:0 "民政党"
-JAP_Liberalism_party_long:0 "民政党"
+JAP_Anarchism_party:0 "无所属组织"
+JAP_Anarchism_party_long:0 "无所属组织"
 
-JAP_Reformism_party:0 "社会大众党"
-JAP_Reformism_party_long:0 "社会大众党"
+JAP_Radical_Socialism_party:0 "日本共产党"
+JAP_Radical_Socialism_party_long:0 "日本共产党"
+
+JAP_Revolutionism_party:0 "日本共产党"
+JAP_Revolutionism_party_long:0 "日本共产党"
+
+JAP_Moderate_Socialism_party:0 "无产党"
+JAP_Moderate_Socialism_party_long:0 "无产党"
+
+JAP_Reformism_party:0 "无所属议员俱乐部"
+JAP_Reformism_party_long:0 "无所属议员俱乐部"
+
+JAP_Liberalism_party:0 "立宪民政党"
+JAP_Liberalism_party_long:0 "立宪民政党"
 
 JAP_Conservatism_party:0 "立宪政友会"
 JAP_Conservatism_party_long:0 "立宪政友会"
 
-JAP_Dictatorship_party:0 "宫内势力"
-JAP_Dictatorship_party_long:0 "宫内势力"
+JAP_Paternalism_party:0 "国民协议党"
+JAP_Paternalism_party_long:0 "国民协议党"
 
-JAP_Nationalism_party:0 "国协党"
-JAP_Nationalism_party_long:0 "国协党"
+JAP_Dictatorship_party:0 "帝国海军(新萨摩系)"
+JAP_Dictatorship_party_long:0 "帝国海军(新萨摩系)"
+
+JAP_Nationalism_party:0 "国民协议党"
+JAP_Nationalism_party_long:0 "国民协议党"
+
+JAP_Neoreactionism_party:0 "社会大众党"
+JAP_Neoreactionism_party_long:0 "社会大众党"
 
 ENG_Reformism_party:0 "工党"
 ENG_Reformism_party_long:0 "工党"
@@ -454,17 +472,50 @@ CHI_Dictatorship_party_long:0 "国民党(统制右派)/国民革命军新右派"
 CHI_Nationalism_party:0 "朴素民族主义舆论"
 CHI_Nationalism_party_long:0 "朴素民族主义舆论"
 
-USA_Reformism_party:0 "联邦党-进步党"
-USA_Reformism_party_long:0 "联邦党-进步党"
+ROM_Anarchism_party:0 "巴枯宁主义革命社团"
+ROM_Anarchism_party_long:0 "巴枯宁主义革命社团"
 
-USA_Liberalism_party:0 "国家党/民主党(自由派)"
-USA_Liberalism_party_long:0 "国家党/民主党(自由派)"
+ROM_Radical_Socialism_party:0 "达契亚社会党"
+ROM_Radical_Socialism_party_long:0 "达契亚社会党"
 
-USA_Conservatism_party:0 "民主党/国家党(保守派)"
-USA_Conservatism_party_long:0 "民主党/国家党(保守派)"
+ROM_Revolutionism_party:0 "达契亚社会党"
+ROM_Revolutionism_party_long:0 "达契亚社会党"
 
-USA_Paternalism_party:0 "民主党(激进保守派)"
-USA_Paternalism_party_long:0 "民主党(激进保守派)"
+ROM_Moderate_Socialism_party:0 "农民民主党"
+ROM_Moderate_Socialism_party_long:0 "农民民主党"
+
+ROM_Reformism_party:0 "自由党"
+ROM_Reformism_party_long:0 "自由党"
+
+ROM_Liberalism_party:0 "社会自由党"
+ROM_Liberalism_party_long:0 "社会自由党"
+
+ROM_Conservatism_party:0 "国家保守党"
+ROM_Conservatism_party_long:0 "国家保守党"
+
+ROM_Paternalism_party:0 "国家保守党"
+ROM_Paternalism_party_long:0 "国家保守党"
+
+ROM_Dictatorship_party:0 "国家保守党"
+ROM_Dictatorship_party_long:0 "国家保守党"
+
+ROM_Nationalism_party:0 "民族联盟"
+ROM_Nationalism_party_long:0 "民族联盟"
+
+ROM_Neoreactionism_party:0 "铁卫团"
+ROM_Neoreactionism_party_long:0 "铁卫团"
+
+USA_Reformism_party:0 "进步党"
+USA_Reformism_party_long:0 "进步党"
+
+USA_Liberalism_party:0 "进步党(建制派)"
+USA_Liberalism_party_long:0 "进步党(建制派)"
+
+USA_Conservatism_party:0 "民主党"
+USA_Conservatism_party_long:0 "民主党"
+
+USA_Paternalism_party:0 "激进党"
+USA_Paternalism_party_long:0 "激进党"
 
 FRA_Neoreactionism_party:0 "法兰西行动"
 FRA_Neoreactionism_party_long:0 "法兰西行动"

@@ -218,11 +218,16 @@ set_politics = {
 	elections_allowed = yes
 }
 set_popularities = {
-	Dictatorship = 5
-	Liberalism = 25
-	Conservatism = 45
-	Nationalism = 15
+	Radical_Socialism = 1
+	Revolutionism = 1
+	Moderate_Socialism = 4
 	Reformism = 10
+	Liberalism = 29
+	Conservatism = 41
+	Paternalism = 9
+	Dictatorship = 5
+	Nationalism = 4
+	Neoreactionism = 6
 }
 
 set_variable={
