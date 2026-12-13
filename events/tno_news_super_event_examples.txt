@@ -1,0 +1,13 @@
+add_namespace = tno_news_super_event
+
+# Run `event tno_news_super_event.1` from the debug console to verify the
+# installed GUI, GFX, scripted GUI, scripted localisation, and close action.
+country_event = {
+    id = tno_news_super_event.1
+    hidden = yes
+    is_triggered_only = yes
+
+    immediate = {
+        tno_news_show_example_super_event = yes
+    }
+}

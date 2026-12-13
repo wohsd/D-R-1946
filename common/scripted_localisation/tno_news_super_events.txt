@@ -1,0 +1,79 @@
+defined_text = {
+    name = Gettno_newsSuperEventImage
+    text = {
+        trigger = {
+            has_global_flag = {
+                flag = tno_news_super_event_visible
+                value = 1
+            }
+        }
+        localization_key = "GFX_tno_news_super_event_example"
+    }
+    text = {
+        localization_key = "GFX_tno_news_super_event_image_default"
+    }
+}
+
+defined_text = {
+    name = Gettno_newsSuperEventTitle
+    text = {
+        trigger = {
+            has_global_flag = {
+                flag = tno_news_super_event_visible
+                value = 1
+            }
+        }
+        localization_key = "tno_news_super_event_example_title"
+    }
+    text = {
+        localization_key = "tno_news_super_event_default_title"
+    }
+}
+
+defined_text = {
+    name = Gettno_newsSuperEventDesc
+    text = {
+        trigger = {
+            has_global_flag = {
+                flag = tno_news_super_event_visible
+                value = 1
+            }
+        }
+        localization_key = "tno_news_super_event_example_desc"
+    }
+    text = {
+        localization_key = "tno_news_super_event_default_desc"
+    }
+}
+
+defined_text = {
+    name = Gettno_newsSuperEventQuote
+    text = {
+        trigger = {
+            has_global_flag = {
+                flag = tno_news_super_event_visible
+                value = 1
+            }
+        }
+        localization_key = "tno_news_super_event_example_quote"
+    }
+    text = {
+        localization_key = "tno_news_super_event_default_quote"
+    }
+}
+
+defined_text = {
+    name = Gettno_newsSuperEventRemark
+    text = {
+        trigger = {
+            has_global_flag = {
+                flag = tno_news_super_event_visible
+                value = 1
+            }
+        }
+        localization_key = "tno_news_super_event_example_remark"
+    }
+    text = {
+        localization_key = "tno_news_super_event_default_remark"
+    }
+}

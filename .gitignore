@@ -1,0 +1,24 @@
+# BEGIN HOI4 Mod Setup managed rules
+.tmp/
+.agents/
+.codex/
+.tools/
+hoi4_wiki/
+paradox_wiki/
+AGENTS.md
+.hoi4-mod-setup/backups/
+.hoi4-mod-setup/cache/
+# END HOI4 Mod Setup managed rules
+# Machine-local tooling files (check.py setup).
+/.tools/local_settings.json
+/.tools/.venv/
+
+# Additional AI agent configs & setup metadata
+.claude/
+.cursor/
+.opencode/
+.qoder/
+.hoi4-mod-setup/
+CLAUDE.md
+opencode.json
+docs/

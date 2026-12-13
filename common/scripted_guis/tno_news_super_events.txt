@@ -1,0 +1,26 @@
+scripted_gui = {
+    tno_news_super_events = {
+        context_type = player_context
+        window_name = "tno_news_super_events"
+
+        visible = {
+            has_global_flag = tno_news_super_event_visible
+        }
+
+        effects = {
+            super_event_close_click = {
+                clr_global_flag = tno_news_super_event_visible
+            }
+        }
+
+        properties = {
+            super_event_image = {
+                image = "[Gettno_newsSuperEventImage]"
+            }
+        }
+
+        ai_enabled = {
+            always = no
+        }
+    }
+}

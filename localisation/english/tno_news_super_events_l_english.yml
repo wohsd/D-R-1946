@@ -1,0 +1,11 @@
+﻿l_english:
+ tno_news_super_event_quote_heading: "Quote of the Day"
+ tno_news_super_event_close_tt: "Close"
+ tno_news_super_event_default_title: "DR1946"
+ tno_news_super_event_default_desc: "This Super Event has not been registered yet."
+ tno_news_super_event_default_quote: "Add a sourced quote in the Super Events registry."
+ tno_news_super_event_default_remark: "Continue"
+ tno_news_super_event_example_title: "DR1946"
+ tno_news_super_event_example_desc: "The reusable Super Events package is installed and ready for registrations."
+ tno_news_super_event_example_quote: "Replace this example with a short, sourced quotation."
+ tno_news_super_event_example_remark: "Begin"
